@@ -83,5 +83,6 @@ If you have any questions about running this project
 
 Contact: 
 Name  : Raghul Sureshbabu 
-Email : x23377755@student.ncirl.ie
+Email : Raghulsuresh11@gmail.com
+
 
